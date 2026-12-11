@@ -8,7 +8,7 @@ On explore une île médiévale, on combat des monstres (jusqu'à des géants de
 
 Ouvrir `index.html` dans un navigateur récent, ou activer GitHub Pages (branche `main`, dossier racine).
 
-Les commandes sont détaillées dans le menu du jeu (« Commandes »). Sur mobile : stick à gauche, glisser à droite pour regarder, toucher pour frapper.
+Sur PC, la plupart des actions passent par le clavier (liste complète dans le menu « Commandes ») ; Tab ouvre la carte. Les commandes sont détaillées dans le menu du jeu (« Commandes »). Sur mobile : stick à gauche, glisser à droite pour regarder, toucher pour frapper.
 
 ## Progression
 
@@ -29,5 +29,6 @@ Bouton « Qualité » sur le menu : basse, moyenne ou élevée. La résolution s
 ## Historique
 
 - v1 : jeu complet (armée, construction, monstres géants, volcan, séquoias, portes, maisons).
+- v4 : personnages humains détaillés (bras, mains, visage, cheveux, casques, boucliers, arcs, outils), Maël en vieux sage, nouvelle texture du sol, mini-carte ronde centrée sur le joueur, vraie carte avec Tab (molette pour zoomer, noms des châteaux, ennemis visibles), interface PC allégée (actions au clavier). La v3 est conservée sur la branche `v3-avant-refonte`.
 - v3 : progression façon Zelda en 30 minutes environ (zones de difficulté, quêtes guidées, coffres, butin des chefs, boucliers, réceptacles de cœur, nuit moins punitive).
 - v2 : optimisation (arbres et rochers regroupés par zones et masqués hors champ, bâtiments et personnages fusionnés, environ 4 fois moins d'objets dessinés par image) et corrections d'affichage (sol, messages, HUD mobile, flammes, personnages qui traversaient la caméra).
