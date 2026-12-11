@@ -10,6 +10,18 @@ Ouvrir `index.html` dans un navigateur récent, ou activer GitHub Pages (branche
 
 Les commandes sont détaillées dans le menu du jeu (« Commandes »). Sur mobile : stick à gauche, glisser à droite pour regarder, toucher pour frapper.
 
+## Progression
+
+L'île est découpée en zones : autour du village, seulement des loups et des gobelins ; plus on s'éloigne, plus les monstres sont forts. Une flèche dorée (en haut à gauche), une colonne de lumière et un cercle sur la carte indiquent toujours la prochaine quête.
+
+1. Parler à Maël, puis ouvrir son coffre : épée de fer et bouclier en bois.
+2. Chasser 5 loups, revenir voir Maël : arc long, potions, or.
+3. Trouver le trésor de la vieille ruine gardée par des gobelins : lance et réceptacle de cœur.
+4. Libérer les châteaux un par un (Fort des gobelins, Fort des ossements, Citadelle des ogres, Forteresse noire) : le chef de chaque château laisse tomber une arme, un bouclier ou un cœur.
+5. Terrasser le Titan des montagnes : bouclier sacré.
+
+Des coffres sont cachés dans chaque zone (visibles sur la carte), et les monstres puissants peuvent laisser tomber du butin. Le bouclier réduit les dégâts reçus (de 20 % à 65 %).
+
 ## Qualité graphique
 
 Bouton « Qualité » sur le menu : basse, moyenne ou élevée. La résolution s'ajuste aussi automatiquement si le jeu passe sous 40 images/s.
@@ -17,4 +29,5 @@ Bouton « Qualité » sur le menu : basse, moyenne ou élevée. La résolution s
 ## Historique
 
 - v1 : jeu complet (armée, construction, monstres géants, volcan, séquoias, portes, maisons).
+- v3 : progression façon Zelda en 30 minutes environ (zones de difficulté, quêtes guidées, coffres, butin des chefs, boucliers, réceptacles de cœur, nuit moins punitive).
 - v2 : optimisation (arbres et rochers regroupés par zones et masqués hors champ, bâtiments et personnages fusionnés, environ 4 fois moins d'objets dessinés par image) et corrections d'affichage (sol, messages, HUD mobile, flammes, personnages qui traversaient la caméra).
