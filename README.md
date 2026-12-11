@@ -29,6 +29,7 @@ Bouton « Qualité » sur le menu : basse, moyenne ou élevée. La résolution s
 ## Historique
 
 - v1 : jeu complet (armée, construction, monstres géants, volcan, séquoias, portes, maisons).
+- v6 : tous les monstres redessinés en volumes arrondis (squelette articulé, araignée, sorcier, golem de pierre moussue, troll, ogre, démon ailé, titan), jambes rondes animées.
 - v5 : marche animée (jambes et bras) des villageois, soldats et ouvriers, loups et gobelins plus réalistes, collision avec les pierres, dialogues plus gros, Maël prioritaire et tourné vers le joueur.
 - v4 : personnages humains détaillés (bras, mains, visage, cheveux, casques, boucliers, arcs, outils), Maël en vieux sage, nouvelle texture du sol, mini-carte ronde centrée sur le joueur, vraie carte avec Tab (molette pour zoomer, noms des châteaux, ennemis visibles), interface PC allégée (actions au clavier). La v3 est conservée sur la branche `v3-avant-refonte`.
 - v3 : progression façon Zelda en 30 minutes environ (zones de difficulté, quêtes guidées, coffres, butin des chefs, boucliers, réceptacles de cœur, nuit moins punitive).
