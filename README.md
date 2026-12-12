@@ -29,6 +29,7 @@ Bouton « Qualité » sur le menu : basse, moyenne ou élevée. La résolution s
 ## Historique
 
 - v1 : jeu complet (armée, construction, monstres géants, volcan, séquoias, portes, maisons).
+- v10.1 : l'armée attaque enfin les géants (distances mesurées jusqu'au bord de leur corps : les soldats encerclent leurs jambes, les archers les visent à portée, dégâts ×1,5 contre les géants).
 - v10 : cinq grandes montagnes escarpées (plusieurs sommets, neige, forêt au pied), visibles de loin grâce à une brume allégée en altitude ; cascades refaites : l'eau jaillit d'une source rocheuse au sommet, dévale le flanc et finit dans un bassin au pied ; coulées de lave sur le volcan (deux permanentes, une nouvelle à chaque éruption) qui brûlent, détruisent les constructions, embrasent les arbres puis refroidissent.
 - v9 : panneau des touches affiché pendant le jeu sur PC (F1 ou bouton ⌨️ pour le masquer), indications contextuelles sous le viseur (parler, ouvrir un coffre, une porte, couper du bois, miner, forger, portail).
 - v8 : éruptions du volcan environ toutes les 3 minutes (grondement d'alerte, colonne de feu, bombes de lave annoncées par des cercles rouges, dégâts aux personnages, monstres et constructions, arbres incendiés, cendres), cascades refaites (rideau d'eau animé, écume, bruine, bassin animé).
