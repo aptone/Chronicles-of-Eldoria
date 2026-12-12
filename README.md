@@ -29,6 +29,7 @@ Bouton « Qualité » sur le menu : basse, moyenne ou élevée. La résolution s
 ## Historique
 
 - v1 : jeu complet (armée, construction, monstres géants, volcan, séquoias, portes, maisons).
+- v8 : éruptions du volcan environ toutes les 3 minutes (grondement d'alerte, colonne de feu, bombes de lave annoncées par des cercles rouges, dégâts aux personnages, monstres et constructions, arbres incendiés, cendres), cascades refaites (rideau d'eau animé, écume, bruine, bassin animé).
 - v7 : combat repensé (les monstres tournent autour du joueur, annoncent leurs attaques par un flash orange, 2 attaquants à la fois au plus, les faibles fuient, les mages gardent leurs distances), retours de frappe (flash blanc, chiffres de dégâts, coups critiques, étincelles, recul, secousse), boss mis en scène (intro cinématique, nom et barre de vie, musique de combat, rage à 50 % avec renforts, attaque au sol annoncée par un cercle rouge, écran de victoire), forêts moins denses et arbres qui bougent beaucoup moins.
 - v6 : tous les monstres redessinés en volumes arrondis (squelette articulé, araignée, sorcier, golem de pierre moussue, troll, ogre, démon ailé, titan), jambes rondes animées.
 - v5 : marche animée (jambes et bras) des villageois, soldats et ouvriers, loups et gobelins plus réalistes, collision avec les pierres, dialogues plus gros, Maël prioritaire et tourné vers le joueur.
