@@ -2,23 +2,27 @@
 
 RPG en 3D à la première personne, jouable dans le navigateur (PC et mobile), en un seul fichier `index.html` (three.js r128 chargé depuis cdnjs).
 
-On explore une île médiévale, on combat des monstres (jusqu'à des géants de 90 m), on récolte bois et fer, on forge des armes, on construit murailles, maisons, portes, tours, villages et châteaux, et on recrute une armée et des ouvriers. Volcan, forêts de séquoias, portails, cycle jour-nuit et météo.
+Le sorcier Malgor a volé l'Œil de Braise, la pierre de feu du volcan, et veut réveiller le Titan des montagnes. On explore une île médiévale, on combat des monstres (jusqu'à des géants de 90 m), on récolte bois et fer, on forge des armes, on construit murailles, maisons, portes, tours, villages et châteaux, et on recrute une armée et des ouvriers. Volcan, forêts de séquoias, portails, cycle jour-nuit et météo.
 
 ## Jouer
 
 Ouvrir `index.html` dans un navigateur récent, ou activer GitHub Pages (branche `main`, dossier racine).
 
-Sur PC, la plupart des actions passent par le clavier (liste complète dans le menu « Commandes ») ; Tab ouvre la carte. Les commandes sont détaillées dans le menu du jeu (« Commandes »). Sur mobile : stick à gauche, glisser à droite pour regarder, toucher pour frapper.
+Sur PC, la plupart des actions passent par le clavier (liste complète dans le menu « Commandes ») ; Tab ouvre la carte (avec sa légende), J le journal des quêtes, E sert à parler, commercer, ouvrir ou dormir. Les commandes sont détaillées dans le menu du jeu (« Commandes »). Sur mobile : stick à gauche, glisser à droite pour regarder, toucher pour frapper.
 
 ## Progression
 
 L'île est découpée en zones : autour du village, seulement des loups et des gobelins ; plus on s'éloigne, plus les monstres sont forts. Une flèche dorée (en haut à gauche), une colonne de lumière et un cercle sur la carte indiquent toujours la prochaine quête.
 
+Une cinématique d'introduction présente l'histoire (Entrée ou bouton « Passer » pour la sauter). Les grands moments (fresque de la ruine, chaque château libéré, chute de Malgor, Titan, épilogue) ont leur scène, et les personnages parlent dans des boîtes de dialogue.
+
 1. Parler à Maël, puis ouvrir son coffre : épée de fer et bouclier en bois.
 2. Chasser 5 loups, revenir voir Maël : arc long, potions, or.
 3. Trouver le trésor de la vieille ruine gardée par des gobelins : lance et réceptacle de cœur.
 4. Libérer les châteaux un par un (Fort des gobelins, Fort des ossements, Citadelle des ogres, Forteresse noire) : le chef de chaque château laisse tomber une arme, un bouclier ou un cœur.
-5. Terrasser le Titan des montagnes : bouclier sacré.
+5. Terrasser le Titan des montagnes, puis rapporter l'Œil de Braise à Maël : épilogue, le volcan s'apaise (éruptions bien plus rares).
+
+Chaque château libéré délivre un allié (capitaine Elric, sœur Ysolde qui soigne, Brann le forgeron). Quatre marchands (Clairval, Pierrefeu, Bourg-aux-Saules, Havre-Brume) vendent potions, armes, boucliers et réceptacles de cœur, et rachètent bois, fer et viande. On peut entrer dans toutes les maisons : lit (dormir jusqu'à l'aube), cheminée, table, étagères.
 
 Des coffres sont cachés dans chaque zone (visibles sur la carte), et les monstres puissants peuvent laisser tomber du butin. Le bouclier réduit les dégâts reçus (de 20 % à 65 %).
 
@@ -27,6 +31,8 @@ Des coffres sont cachés dans chaque zone (visibles sur la carte), et les monstr
 Bouton « Qualité » sur le menu : basse, moyenne ou élevée. La résolution s'ajuste aussi automatiquement si le jeu passe sous 40 images/s.
 
 ## Historique
+
+- v11 : histoire complète (Malgor, l'Œil de Braise, le Titan) avec cinématiques et dialogues ; maisons dans lesquelles on entre (meubles, cheminée éclairée, lit pour dormir) ; trois hameaux et quatre marchands ; alliés libérés dans les châteaux ; journal des quêtes (J) ; légende de la carte et noms des villages ; île réduite d'environ 30 % (moins de marche, monstres et châteaux recalculés) ; nouvelle mer (vagues, reflets du ciel, éclats du soleil). La v10 est conservée sur la branche `v10-avant-histoire`.
 
 - v1 : jeu complet (armée, construction, monstres géants, volcan, séquoias, portes, maisons).
 - v10.1 : l'armée attaque enfin les géants (distances mesurées jusqu'au bord de leur corps : les soldats encerclent leurs jambes, les archers les visent à portée, dégâts ×1,5 contre les géants).
