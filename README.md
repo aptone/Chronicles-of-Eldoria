@@ -33,6 +33,7 @@ Bouton « Qualité » sur le menu : basse, moyenne ou élevée. La résolution s
 
 ## Historique
 
+- v13 : sauvegarde automatique (toutes les 15 s et en quittant la page) : niveau, inventaire, quêtes, châteaux libérés, coffres ouverts, boss vaincus, armée. Le menu propose « Continuer la partie » et « Nouvelle partie ». Le monde est regénéré à l'identique grâce à une graine enregistrée ; la qualité graphique est fixée par la sauvegarde. Les constructions ne sont pas encore sauvegardées.
 - v12 : chapitre II avec trois boss finaux ultra forts (Vorgath, Nyxara, Kor'Thal), cinématiques et dialogues, attaques spéciales (météores, ondes de choc à sauter, téléportation, salves, invocations), trois phases par boss, repaires d'obélisques, bonus de force après chaque victoire.
 - v11 : histoire complète (Malgor, l'Œil de Braise, le Titan) avec cinématiques et dialogues ; maisons dans lesquelles on entre (meubles, cheminée éclairée, lit pour dormir) ; trois hameaux et quatre marchands ; alliés libérés dans les châteaux ; journal des quêtes (J) ; légende de la carte et noms des villages ; île réduite d'environ 30 % (moins de marche, monstres et châteaux recalculés) ; nouvelle mer (vagues, reflets du ciel, éclats du soleil). La v10 est conservée sur la branche `v10-avant-histoire`.
 
