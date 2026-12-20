@@ -21,6 +21,7 @@ Une cinématique d'introduction présente l'histoire (Entrée ou bouton « Passe
 3. Trouver le trésor de la vieille ruine gardée par des gobelins : lance et réceptacle de cœur.
 4. Libérer les châteaux un par un (Fort des gobelins, Fort des ossements, Citadelle des ogres, Forteresse noire) : le chef de chaque château laisse tomber une arme, un bouclier ou un cœur.
 5. Terrasser le Titan des montagnes, puis rapporter l'Œil de Braise à Maël : épilogue, le volcan s'apaise (éruptions bien plus rares).
+6. Chapitre II, les Seigneurs de l'Abîme : trois boss finaux ultra forts. Vorgath, le Roi-Démon des cendres (16 000 PV, près du volcan), Nyxara, la Reine de l'Abîme (22 000 PV, se téléporte derrière le joueur) et Kor'Thal, le Dévoreur de mondes (34 000 PV, ondes de choc par trois). Ils sont présents dès le début du jeu dans leur repaire d'obélisques, avec trois phases chacun, pluie de météores (sortir des cercles), ondes de choc (sauter par-dessus), salves de boules de feu et invocations. Chaque victoire rend les coups du joueur 25 % plus puissants.
 
 Chaque château libéré délivre un allié (capitaine Elric, sœur Ysolde qui soigne, Brann le forgeron). Quatre marchands (Clairval, Pierrefeu, Bourg-aux-Saules, Havre-Brume) vendent potions, armes, boucliers et réceptacles de cœur, et rachètent bois, fer et viande. On peut entrer dans toutes les maisons : lit (dormir jusqu'à l'aube), cheminée, table, étagères.
 
@@ -32,6 +33,7 @@ Bouton « Qualité » sur le menu : basse, moyenne ou élevée. La résolution s
 
 ## Historique
 
+- v12 : chapitre II avec trois boss finaux ultra forts (Vorgath, Nyxara, Kor'Thal), cinématiques et dialogues, attaques spéciales (météores, ondes de choc à sauter, téléportation, salves, invocations), trois phases par boss, repaires d'obélisques, bonus de force après chaque victoire.
 - v11 : histoire complète (Malgor, l'Œil de Braise, le Titan) avec cinématiques et dialogues ; maisons dans lesquelles on entre (meubles, cheminée éclairée, lit pour dormir) ; trois hameaux et quatre marchands ; alliés libérés dans les châteaux ; journal des quêtes (J) ; légende de la carte et noms des villages ; île réduite d'environ 30 % (moins de marche, monstres et châteaux recalculés) ; nouvelle mer (vagues, reflets du ciel, éclats du soleil). La v10 est conservée sur la branche `v10-avant-histoire`.
 
 - v1 : jeu complet (armée, construction, monstres géants, volcan, séquoias, portes, maisons).
